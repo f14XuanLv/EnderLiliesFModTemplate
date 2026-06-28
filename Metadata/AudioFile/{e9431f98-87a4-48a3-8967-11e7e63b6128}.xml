@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="AudioFile" id="{e9431f98-87a4-48a3-8967-11e7e63b6128}">
+		<property name="assetPath">
+			<value>020_BGM_Oubliette_Boss_01_The Sun_Intro.ogg</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>158.572</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{aa72741d-a457-4602-a6ce-1ef047367f94}</destination>
+		</relationship>
+	</object>
+</objects>

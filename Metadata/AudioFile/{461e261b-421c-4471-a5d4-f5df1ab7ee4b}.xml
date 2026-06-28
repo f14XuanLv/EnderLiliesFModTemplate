@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="AudioFile" id="{461e261b-421c-4471-a5d4-f5df1ab7ee4b}">
+		<property name="assetPath">
+			<value>010_BGM_Fort_01_North_Save.ogg</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>225.83866666666665</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{aa72741d-a457-4602-a6ce-1ef047367f94}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="ParameterPreset" id="{fd75f7c8-348c-4ac4-9889-21db4986c602}">
+		<property name="name">
+			<value>PlayerHP</value>
+		</property>
+		<relationship name="folder">
+			<destination>{2fde4d9e-5a33-4536-bb1a-7d976735142b}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{3dd2a5c0-7774-46c8-9684-9e40804a0a48}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{3dd2a5c0-7774-46c8-9684-9e40804a0a48}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>1</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

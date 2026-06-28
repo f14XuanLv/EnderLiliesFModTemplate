@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="MixerGroup" id="{c46102ea-823d-45b1-bda9-995eab01809d}">
+		<property name="name">
+			<value>Reverb-SE-Gameplay</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{f0a48d7f-925e-4bac-bce4-1267a1672043}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{a3509c03-5233-439a-a1a4-71dcf6d9aab3}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{863fe6c0-aee7-47d6-8437-eda3beb22f6a}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{f0a48d7f-925e-4bac-bce4-1267a1672043}">
+		<relationship name="effects">
+			<destination>{b40f5ea7-702e-45d9-83a8-7052bad25b0e}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{a3509c03-5233-439a-a1a4-71dcf6d9aab3}" />
+	<object class="MixerBusFader" id="{b40f5ea7-702e-45d9-83a8-7052bad25b0e}" />
+</objects>

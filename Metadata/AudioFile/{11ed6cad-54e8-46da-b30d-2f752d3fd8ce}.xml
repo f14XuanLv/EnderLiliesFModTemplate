@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="AudioFile" id="{11ed6cad-54e8-46da-b30d-2f752d3fd8ce}">
+		<property name="assetPath">
+			<value>005_BGM_Forest_01_The Witch's Breath.ogg</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>196</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{aa72741d-a457-4602-a6ce-1ef047367f94}</destination>
+		</relationship>
+	</object>
+</objects>

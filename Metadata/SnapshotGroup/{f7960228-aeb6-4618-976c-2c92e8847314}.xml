@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="SnapshotGroup" id="{f7960228-aeb6-4618-976c-2c92e8847314}">
+		<property name="name">
+			<value>Reverb-Church</value>
+		</property>
+		<relationship name="folder">
+			<destination>{ebe03590-1a59-41e2-804a-2e6b48d60a7e}</destination>
+		</relationship>
+	</object>
+</objects>

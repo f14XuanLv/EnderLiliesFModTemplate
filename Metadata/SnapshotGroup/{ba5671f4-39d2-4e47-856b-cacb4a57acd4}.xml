@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="SnapshotGroup" id="{ba5671f4-39d2-4e47-856b-cacb4a57acd4}">
+		<property name="name">
+			<value>InGame-Menu</value>
+		</property>
+		<relationship name="folder">
+			<destination>{ebe03590-1a59-41e2-804a-2e6b48d60a7e}</destination>
+		</relationship>
+	</object>
+</objects>

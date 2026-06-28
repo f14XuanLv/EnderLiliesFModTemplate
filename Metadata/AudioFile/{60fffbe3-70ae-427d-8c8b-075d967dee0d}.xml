@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="AudioFile" id="{60fffbe3-70ae-427d-8c8b-075d967dee0d}">
+		<property name="assetPath">
+			<value>001_BGM_Title_01_Lilie.ogg</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>218</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{aa72741d-a457-4602-a6ce-1ef047367f94}</destination>
+		</relationship>
+	</object>
+</objects>

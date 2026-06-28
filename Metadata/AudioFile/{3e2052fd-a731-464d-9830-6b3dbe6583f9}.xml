@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="AudioFile" id="{3e2052fd-a731-464d-9830-6b3dbe6583f9}">
+		<property name="assetPath">
+			<value>006_BGM_Cave_01_The Grudge_Save.ogg</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>222.50800000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{aa72741d-a457-4602-a6ce-1ef047367f94}</destination>
+		</relationship>
+	</object>
+</objects>

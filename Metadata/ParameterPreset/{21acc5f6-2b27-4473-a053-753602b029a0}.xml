@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="ParameterPreset" id="{21acc5f6-2b27-4473-a053-753602b029a0}">
+		<property name="name">
+			<value>IsInside</value>
+		</property>
+		<relationship name="folder">
+			<destination>{2fde4d9e-5a33-4536-bb1a-7d976735142b}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{39722e35-45d4-442d-9570-4dcac3ab8dc8}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{39722e35-45d4-442d-9570-4dcac3ab8dc8}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

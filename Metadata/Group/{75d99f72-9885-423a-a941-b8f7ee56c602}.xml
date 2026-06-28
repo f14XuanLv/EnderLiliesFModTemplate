@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="MixerGroup" id="{75d99f72-9885-423a-a941-b8f7ee56c602}">
+		<property name="name">
+			<value>Underwater-SE-Gameplay</value>
+		</property>
+		<relationship name="masters">
+			<destination>{7268654b-79b8-410c-b26f-ca96fff9ad16}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{7209cb8f-d14f-4b76-8906-22eb209418a3}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{38f57546-7c0e-4b3b-a350-178566eb45db}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{abed702e-ef66-4139-8ece-28d9412389c0}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{7209cb8f-d14f-4b76-8906-22eb209418a3}">
+		<relationship name="effects">
+			<destination>{a2f65353-bc1d-49e6-8923-17b320a53e9c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{38f57546-7c0e-4b3b-a350-178566eb45db}" />
+	<object class="MixerBusFader" id="{a2f65353-bc1d-49e6-8923-17b320a53e9c}" />
+</objects>

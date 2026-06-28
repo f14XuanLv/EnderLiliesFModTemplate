@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.01.00">
+	<object class="MixerGroup" id="{d5c263b9-bf97-4cf7-92a8-4c51628cd469}">
+		<property name="name">
+			<value>Reverb-Ambience</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{4863f12d-df66-42bc-bf44-c8e1b8c5a1ba}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{c2a9c1bb-6265-4349-86e8-1f222d6e6254}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{ecf40e76-7367-4f18-93f3-e84bf9d21dc1}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{4863f12d-df66-42bc-bf44-c8e1b8c5a1ba}">
+		<relationship name="effects">
+			<destination>{e23aedaa-1a44-410e-9148-d2f6613f7773}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{c2a9c1bb-6265-4349-86e8-1f222d6e6254}" />
+	<object class="MixerBusFader" id="{e23aedaa-1a44-410e-9148-d2f6613f7773}" />
+</objects>
